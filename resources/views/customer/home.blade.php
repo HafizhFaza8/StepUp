@@ -17,7 +17,7 @@
                         Temukan sepatu pilihan dengan desain,
                         kualitas, dan kenyamanan terbaik.
                     </p>
-                    <a href="#" class="btn btn-dark-custom mt-3">
+                    <a href="{{ route('products.index') }}" class="btn btn-dark-custom mt-3">
                         Belanja Sekarang
                     </a>
                 </div>
@@ -33,7 +33,7 @@
     <section class="container mt-5">
         <div class="d-flex justify-content-between align-items-center mb-4">
             <h3 class="fw-bold">Kategori Pilihan</h3>
-            <a href="#" class="text-dark small">Lihat Semua</a>
+            <a href="{{ route('products.index') }}" class="text-dark small">Lihat Semua</a>
         </div>
 
         <div class="row g-3">
@@ -65,10 +65,10 @@
 
         @php
             $products = [
-                ['name' => 'Nike Air Max', 'brand' => 'Nike', 'price' => '1.899.000', 'image' => 'Adidas Putih.jpeg'],
-                ['name' => 'Adidas Ultraboost', 'brand' => 'Adidas', 'price' => '2.199.000', 'image' => 'Puma Hitam.jpeg'],
-                ['name' => 'New Balance 530', 'brand' => 'New Balance', 'price' => '1.599.000', 'image' => 'Puma Kuning.jpeg'],
-                ['name' => 'Puma Suede Classic', 'brand' => 'Puma', 'price' => '1.299.000', 'image' => 'Spezial Biru.jpeg'],
+                ['name' => 'Adidas Hochelaga Super Spezial', 'brand' => 'Adidas', 'price' => '1.899.000', 'image' => 'Adidas Putih.jpeg'],
+                ['name' => 'Puma Speedcat OG Black White', 'brand' => 'Puma', 'price' => '2.199.000', 'image' => 'Puma Hitam.jpeg'],
+                ['name' => 'Puma Speedcat OG Archice Gold White', 'brand' => 'Puma', 'price' => '1.999.000', 'image' => 'Puma Kuning.jpeg'],
+                ['name' => 'Adidas Handball Spezial Light Blue', 'brand' => 'Adidas', 'price' => '1.899.000', 'image' => 'Spezial Biru.jpeg'],
             ];
         @endphp
 
